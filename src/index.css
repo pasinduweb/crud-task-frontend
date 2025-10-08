@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+form {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #999;
+  font-size: 14px;
+  width: 200px;
+}
+
+input:focus {
+  border-color: blue;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  background: #888;
+  color: white;
+  border: 1px solid #666;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #666;
+}
+
+.toolbar {
+  display: flex;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.toolbar input {
+  margin-right: 10px;
+}
+
+/* .toolbar button {
+  margin-right: 10px;
+} */
+
+.toolbar .add-btn {
+  margin-left: auto;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: white;
+  border: 1px solid #999;
+}
+
+th {
+  text-align: left;
+  padding: 12px 8px;
+  border-bottom: 1px solid #999;
+}
+
+td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #999;
+}
+
+/* Action Buttons */
+td button {
+  padding: 5px 10px;
+  margin-right: 5px;
+  font-size: 12px;
+}
+
+/* Header */
+.header {
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border: 2px solid #888;
+  width: 90%;
+  max-width: 450px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+/* Form Container */
+.form-container {
+  padding: 0;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.form-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.close-btn {
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px 8px;
+}
+
+.form-container form {
+  padding: 15px;
+  margin: 0;
+  background: none;
+}
+
+.form-container form input {
+  display: block;
+  margin-bottom: 10px;
+  width: 90%;
+}
+
+.form-actions {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.form-actions button {
+  margin-left: 10px;
+}
